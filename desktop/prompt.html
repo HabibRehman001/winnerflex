@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>StudioCAD</title>
+    <style>
+      body { margin: 0; padding: 1.1rem; font: 14px system-ui, sans-serif; color: #172c34; background: #f2f7f5; }
+      form { display: grid; gap: 0.7rem; }
+      label { white-space: pre-wrap; max-height: 3.3rem; overflow: auto; }
+      input, button { font: inherit; color: inherit; border: 1px solid #a8bbbb; border-radius: 0.3rem; padding: 0.4rem 0.6rem; }
+      .actions { display: flex; justify-content: end; gap: 0.5rem; }
+      button[type="submit"] { color: white; background: #14645d; border-color: #14645d; }
+    </style>
+  </head>
+  <body>
+    <form>
+      <label id="question" for="value"></label>
+      <input id="value" maxlength="4000">
+      <div class="actions">
+        <button id="cancel" type="button">Cancel</button>
+        <button type="submit">OK</button>
+      </div>
+    </form>
+  </body>
+</html>

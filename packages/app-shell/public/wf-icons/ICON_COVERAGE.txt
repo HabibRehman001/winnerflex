@@ -1,0 +1,36 @@
+WINNER TOOLBAR ICONS (clear crop)
+============================================================
+YES  view-plan        -> tool-view-plan  (toolbar/01-view-plan.png)
+YES  view-elev        -> tool-view-elev-front  (toolbar/02-view-elev.png)
+YES  view-corner-l    -> tool-view-elev-side  (toolbar/03-view-corner-l.png)
+YES  view-corner-r    -> tool-view-perspective  (toolbar/04-view-corner-r.png)
+YES  save             -> tool-save  (toolbar/05-save.png)
+YES  print            -> tool-print  (toolbar/06-print.png)
+YES  undo             -> tool-undo  (toolbar/08-undo.png)
+YES  redo             -> tool-redo  (toolbar/09-redo.png)
+YES  cut              -> tool-cut  (toolbar/10-cut.png)
+YES  copy             -> tool-copy  (toolbar/11-copy.png)
+YES  paste            -> tool-paste  (toolbar/12-paste.png)
+YES  zoom-in          -> tool-zoom-in  (toolbar/13-zoom-in.png)
+YES  zoom-out         -> tool-zoom-out  (toolbar/14-zoom-out.png)
+YES  zoom-fit         -> tool-zoom-fit  (toolbar/15-zoom-fit.png)
+YES  select           -> tool-select  (toolbar/24-select.png)
+YES  grid             -> tool-grid  (toolbar/28-grid.png)
+YES  mirror           -> tool-mirror  (toolbar/29-mirror.png)
+YES  measure-tape     -> tool-measure  (toolbar/31-measure-tape.png)
+
+NOT WIRED:
+NO   back
+NO   render-360
+NO   zoom-window
+NO   zoom-prev
+NO   doc
+NO   comment
+NO   text
+NO   palette
+NO   rotate
+NO   calculator
+NO   move-x
+NO   move-y
+NO   move-z
+NO   align

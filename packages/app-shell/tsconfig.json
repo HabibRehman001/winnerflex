@@ -1,0 +1,19 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "jsx": "react-jsx",
+    "outDir": "dist",
+    "rootDir": "src",
+    "noEmit": true
+  },
+  "include": ["src"],
+  "references": [
+    { "path": "../shared" },
+    { "path": "../drawing" },
+    { "path": "../catalog" },
+    { "path": "../project" },
+    { "path": "../pricing" },
+    { "path": "../model-io" },
+    { "path": "../render-bridge" }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "esModuleInterop": true,
+    "strict": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "declaration": true,
+    "declarationMap": true,
+    "sourceMap": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "noFallthroughCasesInSwitch": true,
+    "baseUrl": ".",
+    "paths": {
+      "@studiocad/shared": ["packages/shared/src/index.ts"],
+      "@studiocad/drawing": ["packages/drawing/src/index.ts"],
+      "@studiocad/catalog": ["packages/catalog/src/index.ts"],
+      "@studiocad/project": ["packages/project/src/index.ts"],
+      "@studiocad/pricing": ["packages/pricing/src/index.ts"],
+      "@studiocad/model-io": ["packages/model-io/src/index.ts"],
+      "@studiocad/render-bridge": ["packages/render-bridge/src/index.ts"]
+    }
+  }
+}

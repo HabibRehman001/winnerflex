@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "articles": [
+    {
+      "code": "SAMPLE-BASE-500",
+      "name": "Sample base 500",
+      "category": "Base",
+      "unitPrice": 399,
+      "listPrice": 399,
+      "finishCodes": ["WHT", "OAK"]
+    },
+    {
+      "code": "SAMPLE-TAP-PRO",
+      "name": "Sample pro tap",
+      "category": "Tap",
+      "unitPrice": 129,
+      "listPrice": 129
+    }
+  ]
+}

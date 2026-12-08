@@ -1,0 +1,436 @@
+{
+  "source": "image-8bff4b17-9e6e-40e5-affc-d410886ee37a.png",
+  "toolbar": [
+    {
+      "id": "back",
+      "file": "toolbar/00-back.png",
+      "box": [
+        4,
+        0,
+        30,
+        35
+      ]
+    },
+    {
+      "id": "view-plan",
+      "file": "toolbar/01-view-plan.png",
+      "box": [
+        46,
+        0,
+        68,
+        35
+      ]
+    },
+    {
+      "id": "view-elev",
+      "file": "toolbar/02-view-elev.png",
+      "box": [
+        68,
+        0,
+        94,
+        35
+      ]
+    },
+    {
+      "id": "view-corner-l",
+      "file": "toolbar/03-view-corner-l.png",
+      "box": [
+        96,
+        0,
+        120,
+        35
+      ]
+    },
+    {
+      "id": "view-corner-r",
+      "file": "toolbar/04-view-corner-r.png",
+      "box": [
+        122,
+        0,
+        148,
+        35
+      ]
+    },
+    {
+      "id": "save",
+      "file": "toolbar/05-save.png",
+      "box": [
+        148,
+        0,
+        178,
+        35
+      ]
+    },
+    {
+      "id": "print",
+      "file": "toolbar/06-print.png",
+      "box": [
+        182,
+        0,
+        208,
+        35
+      ]
+    },
+    {
+      "id": "render-360",
+      "file": "toolbar/07-render-360.png",
+      "box": [
+        216,
+        0,
+        246,
+        35
+      ]
+    },
+    {
+      "id": "undo",
+      "file": "toolbar/08-undo.png",
+      "box": [
+        256,
+        0,
+        276,
+        35
+      ]
+    },
+    {
+      "id": "redo",
+      "file": "toolbar/09-redo.png",
+      "box": [
+        280,
+        0,
+        302,
+        35
+      ]
+    },
+    {
+      "id": "cut",
+      "file": "toolbar/10-cut.png",
+      "box": [
+        316,
+        0,
+        340,
+        35
+      ]
+    },
+    {
+      "id": "copy",
+      "file": "toolbar/11-copy.png",
+      "box": [
+        342,
+        0,
+        364,
+        35
+      ]
+    },
+    {
+      "id": "paste",
+      "file": "toolbar/12-paste.png",
+      "box": [
+        366,
+        0,
+        390,
+        35
+      ]
+    },
+    {
+      "id": "zoom-in",
+      "file": "toolbar/13-zoom-in.png",
+      "box": [
+        406,
+        0,
+        426,
+        35
+      ]
+    },
+    {
+      "id": "zoom-out",
+      "file": "toolbar/14-zoom-out.png",
+      "box": [
+        426,
+        0,
+        452,
+        35
+      ]
+    },
+    {
+      "id": "zoom-selection",
+      "file": "toolbar/15-zoom-selection.png",
+      "box": [
+        454,
+        0,
+        478,
+        35
+      ]
+    },
+    {
+      "id": "zoom-fit",
+      "file": "toolbar/16-zoom-fit.png",
+      "box": [
+        478,
+        0,
+        506,
+        35
+      ]
+    },
+    {
+      "id": "zoom-prev",
+      "file": "toolbar/17-zoom-prev.png",
+      "box": [
+        506,
+        0,
+        532,
+        35
+      ]
+    },
+    {
+      "id": "doc",
+      "file": "toolbar/18-doc.png",
+      "box": [
+        532,
+        0,
+        564,
+        35
+      ]
+    },
+    {
+      "id": "comment",
+      "file": "toolbar/19-comment.png",
+      "box": [
+        564,
+        0,
+        592,
+        35
+      ]
+    },
+    {
+      "id": "text",
+      "file": "toolbar/20-text.png",
+      "box": [
+        594,
+        0,
+        618,
+        35
+      ]
+    },
+    {
+      "id": "palette",
+      "file": "toolbar/21-palette.png",
+      "box": [
+        618,
+        0,
+        644,
+        35
+      ]
+    },
+    {
+      "id": "rotate",
+      "file": "toolbar/22-rotate.png",
+      "box": [
+        654,
+        0,
+        678,
+        35
+      ]
+    },
+    {
+      "id": "calculator",
+      "file": "toolbar/23-calculator.png",
+      "box": [
+        688,
+        0,
+        714,
+        35
+      ]
+    },
+    {
+      "id": "select",
+      "file": "toolbar/24-select.png",
+      "box": [
+        722,
+        0,
+        752,
+        35
+      ]
+    },
+    {
+      "id": "snap-ext",
+      "file": "toolbar/25-snap-ext.png",
+      "box": [
+        752,
+        0,
+        776,
+        35
+      ]
+    },
+    {
+      "id": "snap-int",
+      "file": "toolbar/26-snap-int.png",
+      "box": [
+        776,
+        0,
+        802,
+        35
+      ]
+    },
+    {
+      "id": "snap-parallel",
+      "file": "toolbar/27-snap-parallel.png",
+      "box": [
+        802,
+        0,
+        826,
+        35
+      ]
+    },
+    {
+      "id": "grid",
+      "file": "toolbar/28-grid.png",
+      "box": [
+        826,
+        0,
+        852,
+        35
+      ]
+    },
+    {
+      "id": "dims",
+      "file": "toolbar/29-dims.png",
+      "box": [
+        852,
+        0,
+        882,
+        35
+      ]
+    },
+    {
+      "id": "align",
+      "file": "toolbar/30-align.png",
+      "box": [
+        888,
+        0,
+        912,
+        35
+      ]
+    },
+    {
+      "id": "measure-tape",
+      "file": "toolbar/31-measure-tape.png",
+      "box": [
+        916,
+        0,
+        942,
+        35
+      ]
+    }
+  ],
+  "toolMap": {
+    "back": null,
+    "view-plan": "view-plan",
+    "view-elev": "view-elev-front",
+    "view-corner-l": "view-elev-side",
+    "view-corner-r": "view-perspective",
+    "save": "save",
+    "print": "print",
+    "render-360": null,
+    "undo": "undo",
+    "redo": "redo",
+    "cut": "cut",
+    "copy": "copy",
+    "paste": "paste",
+    "zoom-in": "zoom-in",
+    "zoom-out": "zoom-out",
+    "zoom-selection": null,
+    "zoom-fit": "zoom-fit",
+    "zoom-prev": null,
+    "doc": null,
+    "comment": "comment",
+    "text": "text",
+    "palette": null,
+    "rotate": "rotate",
+    "calculator": "nudge-calc",
+    "select": "select",
+    "snap-ext": null,
+    "snap-int": null,
+    "snap-parallel": null,
+    "grid": "plan-grid",
+    "dims": null,
+    "align": null,
+    "measure-tape": "measure"
+  },
+  "iconFileByToolId": {
+    "view-plan": "toolbar/01-view-plan.png",
+    "view-elev-front": "toolbar/02-view-elev.png",
+    "view-elev-side": "toolbar/03-view-corner-l.png",
+    "view-perspective": "toolbar/04-view-corner-r.png",
+    "save": "toolbar/05-save.png",
+    "print": "toolbar/06-print.png",
+    "undo": "toolbar/08-undo.png",
+    "redo": "toolbar/09-redo.png",
+    "cut": "toolbar/10-cut.png",
+    "copy": "toolbar/11-copy.png",
+    "paste": "toolbar/12-paste.png",
+    "zoom-in": "toolbar/13-zoom-in.png",
+    "zoom-out": "toolbar/14-zoom-out.png",
+    "zoom-fit": "toolbar/16-zoom-fit.png",
+    "comment": "toolbar/19-comment.png",
+    "text": "toolbar/20-text.png",
+    "rotate": "toolbar/22-rotate.png",
+    "nudge-calc": "toolbar/23-calculator.png",
+    "select": "toolbar/24-select.png",
+    "plan-grid": "toolbar/28-grid.png",
+    "measure": "toolbar/31-measure-tape.png"
+  },
+  "groups": [
+    [
+      "back"
+    ],
+    [
+      "view-plan",
+      "view-elev",
+      "view-corner-l",
+      "view-corner-r"
+    ],
+    [
+      "save",
+      "print"
+    ],
+    [
+      "render-360"
+    ],
+    [
+      "undo",
+      "redo"
+    ],
+    [
+      "cut",
+      "copy",
+      "paste"
+    ],
+    [
+      "zoom-in",
+      "zoom-out",
+      "zoom-selection",
+      "zoom-fit",
+      "zoom-prev"
+    ],
+    [
+      "doc",
+      "comment",
+      "text",
+      "palette"
+    ],
+    [
+      "rotate",
+      "calculator"
+    ],
+    [
+      "select",
+      "snap-ext",
+      "snap-int",
+      "snap-parallel",
+      "grid",
+      "dims",
+      "align",
+      "measure-tape"
+    ]
+  ]
+}
